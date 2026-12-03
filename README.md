@@ -16,7 +16,7 @@
     <a href="#watch-locvak-in-action--see-the-demo">Watch in Action (YouTube Demo)</a> &nbsp;·&nbsp;
     <a href="#why-we-built-locvak">Why We Built It</a> &nbsp;·&nbsp;
     <a href="#how-zero-voice-or-text-leaves-your-machine">Zero-Cloud Proof</a> &nbsp;·&nbsp;
-    <a href="#verified-product-benchmarks">Benchmarks</a> &nbsp;·&nbsp;
+    <a href="#verified-product-benchmarks-public-pre-launch-standards">Benchmarks</a> &nbsp;·&nbsp;
     <a href="https://locvak.com/blog/">45 Guides</a> &nbsp;·&nbsp;
     <a href="https://locvak.com/#early-access"><strong>3 Months Free Early Access</strong></a>
   </p>
