@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Request Early Access (3 Months Free at Launch)
+    url: https://locvak.com/#early-access
+    about: Reserve 3 full months free at launch ($0, no credit card) for macOS & Windows at locvak.com.
+  - name: Read Privacy & IT Verification Guides
+    url: https://locvak.com/privacy
+    about: Inspect independent network audit documentation proving zero voice or text leaves your machine.
+  - name: Contact LOCVAK (Enterprise, Compliance & Support)
+    url: mailto:hello@locvak.com
+    about: Email hello@locvak.com for enterprise pilots, HIPAA/legal security reviews, or media inquiries.

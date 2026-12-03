@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "LOCVAK — The Private Voice-First Productivity App for Mac & Windows"
+message: "Official product overview, zero-cloud verification guides, and brand resources for LOCVAK (pronounced 'Loh-vak')."
+type: software
+authors:
+  - given-names: "Gautam"
+    family-names: "Gupta"
+url: "https://locvak.com/"
+repository-code: "https://github.com/gautamxai/locvak"
+abstract: "LOCVAK (pronounced 'Loh-vak') is a private voice-first productivity application for macOS and Windows delivering sub-500ms on-device speed across 28+ languages, app-aware prose formatting, and zero voice or workspace text uploaded to cloud servers."
+keywords:
+  - locvak
+  - loh-vak
+  - voice-first-productivity
+  - on-device-ai
+  - offline-speech-to-text
+  - zero-cloud-privacy
+  - macos
+  - windows
+license: MIT
+date-released: "2026-12-03"
