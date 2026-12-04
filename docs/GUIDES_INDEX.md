@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>LOCVAK Knowledge Journal — Complete Index of 49 Product, Benchmark &amp; Compliance Guides</h1>
+  <h1>LOCVAK Knowledge Journal — Complete Index of 57 Product, Benchmark &amp; Compliance Guides</h1>
   <p>Canonical public technical articles, firewall audits, workflow playbooks, and regional compliance guides hosted at <a href="https://locvak.com/blog/">locvak.com/blog/</a>.</p>
 </div>
 
@@ -39,6 +39,14 @@
 - [Private Offline Voice Productivity in the UK: Meeting UK GDPR, ICO, NHS DSPT, SRA &amp; FCA Standards Without Cloud Uploads](https://locvak.com/blog/uk-gdpr-ico-nhs-dspt-sra-fca-offline-voice-dictation)
 - [Private Offline Voice Productivity in France: Navigating CNIL, HDS Healthcare Rules &amp; CSE Reviews Without Cloud Uploads](https://locvak.com/blog/france-cnil-hds-cse-offline-voice-dictation)
 - [Swiss Privacy-First Voice Productivity: Quad-Lingual (DE/FR/IT/EN) Execution for revDSG, FINMA &amp; Banking Secrecy](https://locvak.com/blog/switzerland-revdsg-nfadp-finma-multilingual-offline-voice)
+- [Offline Voice Productivity in the Netherlands: Navigating AP (AVG), NEN 7510 &amp; Ondernemingsraad Reviews Without Cloud Audio](https://locvak.com/blog/netherlands-ap-nen-7510-ondernemingsraad-offline-voice-dictation)
+- [Private Offline Voice Productivity in Italy: Navigating Garante Privacy &amp; Art. 4 Statuto dei Lavoratori Without Cloud Audio](https://locvak.com/blog/italy-garante-statuto-lavoratori-offline-voice-dictation)
+- [Offline Voice Productivity in Spain: Meeting AEPD, LOPDGDD &amp; ENS Standards in Spanish &amp; English Without Cloud Audio](https://locvak.com/blog/spain-aepd-lopdgdd-ens-offline-voice-dictation)
+- [Offline Voice Productivity in Poland: Protecting Enterprise NDAs, UODO (RODO), KNF &amp; NIS2 Compliance Without Cloud Audio](https://locvak.com/blog/poland-uodo-knf-nis2-nda-offline-voice-dictation)
+- [Private Offline Voice Productivity in Ireland: Eliminating Shadow AI Risk Under DPC Lead-Regulator Scrutiny, HSE &amp; Central Bank Rules](https://locvak.com/blog/ireland-dpc-gdpr-enterprise-shadow-ai-offline-voice-dictation)
+- [Multilingual Offline Voice in Belgium &amp; Luxembourg: 4 Languages (FR/NL/DE/EN) for APD/GBA, EU Antitrust Law &amp; CSSF Banking](https://locvak.com/blog/belgium-luxembourg-apd-cssf-multilingual-offline-voice-dictation)
+- [Offline Voice Productivity in Austria: Meeting DSB, DSG, Schrems II &amp; ArbVG Works Council Standards Across DACH](https://locvak.com/blog/austria-dsb-schrems-ii-dach-offline-voice-dictation)
+- [Offline Voice Productivity in Portugal: CNPD Privacy &amp; Bilingual Portuguese + English Speed Across Lisbon &amp; Porto](https://locvak.com/blog/portugal-cnpd-gdpr-portuguese-offline-voice-dictation)
 - [US State Privacy &amp; Biometric Laws (Illinois BIPA, California CCPA/CPRA, Texas CUBI &amp; NY SHIELD)](https://locvak.com/blog/us-state-biometric-and-privacy-laws-bipa-ccpa-voice-dictation)
 - [CMMC 2.0, ITAR &amp; FedRAMP Air-Gapped Reality: Why US Defense Contractors Run Voice Productivity Strictly On-Device](https://locvak.com/blog/us-govcon-itar-fedramp-defense-engineering-offline-dictation)
 - [Surviving US Tax Season &amp; SEC/FINRA Supervision: How CPAs, CFPs &amp; Advisory Teams Draft Memos 4x Faster Without Cloud Uploads](https://locvak.com/blog/us-cpa-tax-advisory-sec-finra-compliance-offline-voice)
