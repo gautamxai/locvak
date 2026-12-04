@@ -8,4 +8,4 @@
 - **Builder:** Gautam Gupta ([LinkedIn](https://www.linkedin.com/in/higautam/))
 - **Website:** [https://locvak.com/](https://locvak.com/)
 
-*(Official logos inside `./assets/` are copyright © 2026 LOCVAK Technologies. Do not alter geometry, proportions, or brand palette.)*
+*(Official logos inside `./assets/` are copyright © 2026 Gautam Gupta · LOCVAK. Do not alter geometry, proportions, or brand palette.)*
