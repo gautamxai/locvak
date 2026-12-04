@@ -183,6 +183,7 @@ Security teams, general counsel, and CISOs never have to rely solely on marketin
 - **LinkedIn Company Page:** [https://www.linkedin.com/company/locvak/](https://www.linkedin.com/company/locvak/)
 - **Builder (Gautam Gupta):** [https://www.linkedin.com/in/higautam/](https://www.linkedin.com/in/higautam/)
 - **Instagram (`@loc.vak`):** [https://www.instagram.com/loc.vak/](https://www.instagram.com/loc.vak/)
+- **TikTok (`@locvak_official`):** [https://www.tiktok.com/@locvak_official](https://www.tiktok.com/@locvak_official)
 - **GitHub Builder Profile:** [https://github.com/gautamxai](https://github.com/gautamxai)
 - **Enterprise, Compliance &amp; Media Inquiries:** [hello@locvak.com](mailto:hello@locvak.com)
 
