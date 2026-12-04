@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>LOCVAK Knowledge Journal — Complete Index of 45 Product, Benchmark &amp; Compliance Guides</h1>
+  <h1>LOCVAK Knowledge Journal — Complete Index of 49 Product, Benchmark &amp; Compliance Guides</h1>
   <p>Canonical public technical articles, firewall audits, workflow playbooks, and regional compliance guides hosted at <a href="https://locvak.com/blog/">locvak.com/blog/</a>.</p>
 </div>
 
@@ -34,7 +34,11 @@
 - [Why Enterprise Law Firms and Healthcare Systems Are Banning Cloud Voice Dictation (And What Replaces It)](https://locvak.com/blog/why-law-firms-and-hospitals-are-banning-cloud-voice-dictation)
 - [Eliminating Shadow AI Voice Risk: Why Knowledge Teams Need an Approved Offline Dictation App](https://locvak.com/blog/shadow-ai-voice-dictation-enterprise-it-policy-guide)
 - [GDPR Compliance and Voice Data: Why European Enterprises Are Moving to Air-Gapped Speech Intelligence](https://locvak.com/blog/gdpr-compliance-and-voice-data-european-enterprises)
-- [Europe's GDPR, EU AI Act, Works Councils &amp; UK/Swiss Rules: Complete Guide to Compliant Voice AI Across Europe](https://locvak.com/blog/european-gdpr-eu-ai-act-and-works-council-offline-voice-ai)
+- [Europe's 12-Country Compliance &amp; Multilingual Voice Hub: GDPR, EU AI Act, Works Councils, UK GDPR &amp; Swiss FADP](https://locvak.com/blog/european-gdpr-eu-ai-act-and-works-council-offline-voice-ai)
+- [Offline Voice Productivity in Germany: Navigating DSGVO, § 203 StGB &amp; Betriebsrat Reviews Without Cloud Audio](https://locvak.com/blog/germany-dsgvo-betriebsrat-203-stgb-offline-voice-dictation)
+- [Private Offline Voice Productivity in the UK: Meeting UK GDPR, ICO, NHS DSPT, SRA &amp; FCA Standards Without Cloud Uploads](https://locvak.com/blog/uk-gdpr-ico-nhs-dspt-sra-fca-offline-voice-dictation)
+- [Private Offline Voice Productivity in France: Navigating CNIL, HDS Healthcare Rules &amp; CSE Reviews Without Cloud Uploads](https://locvak.com/blog/france-cnil-hds-cse-offline-voice-dictation)
+- [Swiss Privacy-First Voice Productivity: Quad-Lingual (DE/FR/IT/EN) Execution for revDSG, FINMA &amp; Banking Secrecy](https://locvak.com/blog/switzerland-revdsg-nfadp-finma-multilingual-offline-voice)
 - [US State Privacy &amp; Biometric Laws (Illinois BIPA, California CCPA/CPRA, Texas CUBI &amp; NY SHIELD)](https://locvak.com/blog/us-state-biometric-and-privacy-laws-bipa-ccpa-voice-dictation)
 - [CMMC 2.0, ITAR &amp; FedRAMP Air-Gapped Reality: Why US Defense Contractors Run Voice Productivity Strictly On-Device](https://locvak.com/blog/us-govcon-itar-fedramp-defense-engineering-offline-dictation)
 - [Surviving US Tax Season &amp; SEC/FINRA Supervision: How CPAs, CFPs &amp; Advisory Teams Draft Memos 4x Faster Without Cloud Uploads](https://locvak.com/blog/us-cpa-tax-advisory-sec-finra-compliance-offline-voice)

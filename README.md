@@ -17,7 +17,7 @@
     <a href="#why-we-built-locvak">Why We Built It</a> &nbsp;·&nbsp;
     <a href="#how-zero-voice-or-text-leaves-your-machine">Zero-Cloud Proof</a> &nbsp;·&nbsp;
     <a href="#verified-product-benchmarks-public-pre-launch-standards">Benchmarks</a> &nbsp;·&nbsp;
-    <a href="https://locvak.com/blog/">45 Guides</a> &nbsp;·&nbsp;
+    <a href="https://locvak.com/blog/">49 Guides</a> &nbsp;·&nbsp;
     <a href="https://locvak.com/#early-access"><strong>3 Months Free Early Access</strong></a>
   </p>
 
@@ -166,7 +166,7 @@ Security teams, general counsel, and CISOs never have to rely solely on marketin
 - **[`docs/APPS_AND_USE_CASES.md`](./docs/APPS_AND_USE_CASES.md)** — Supported apps (`Cursor`, `Claude Code`, `Gmail`, `Slack`, `Notion`, `Salesforce`, `Epic`), regulated workflows (`HIPAA`, `ABA Rule 1.6`, `SEC/FINRA`, `ITAR/CMMC`), `28+` offline languages, and hardware parity
 - **[`docs/VIDEOS.md`](./docs/VIDEOS.md)** — Official YouTube demo video (`youtu.be/fC-5XVUWkr8`), animated workflow preview, and `@locvak` walkthrough series
 - **[`docs/FAQ.md`](./docs/FAQ.md)** — Answers on pronunciation, Mac &amp; Windows specs, offline parity, privacy boundaries, and 3 months free Early Access
-- **[`docs/GUIDES_INDEX.md`](./docs/GUIDES_INDEX.md)** — Complete categorized directory linking directly to **all 45 guides** at [`locvak.com/blog/`](https://locvak.com/blog/)
+- **[`docs/GUIDES_INDEX.md`](./docs/GUIDES_INDEX.md)** — Complete categorized directory linking directly to **all 49 guides** at [`locvak.com/blog/`](https://locvak.com/blog/)
 - **[`PRIVACY.md`](./PRIVACY.md)** · **[`SECURITY.md`](./SECURITY.md)** · **[`BRAND.md`](./BRAND.md)** · **[`CONTRIBUTING.md`](./CONTRIBUTING.md)** · **[`CITATION.cff`](./CITATION.cff)**
 
 *(Repository policy: `main` is branch-protected (`0` external collaborators, Wikis &amp; Projects disabled). Feel free to **Star**, **Pin**, **Reference**, **Cite**, or **Fork** your own copy. Application binaries are hosted separately.)*
@@ -178,7 +178,7 @@ Security teams, general counsel, and CISOs never have to rely solely on marketin
 - **Website &amp; Early Access (3 Months Free):** [https://locvak.com/](https://locvak.com/)
 - **About &amp; Pronunciation (`"Loh-vak"`):** [https://locvak.com/about](https://locvak.com/about)
 - **Privacy Architecture:** [https://locvak.com/privacy](https://locvak.com/privacy)
-- **Product &amp; Compliance Journal (45 Guides):** [https://locvak.com/blog/](https://locvak.com/blog/)
+- **Product &amp; Compliance Journal (49 Guides):** [https://locvak.com/blog/](https://locvak.com/blog/)
 - **YouTube Channel (`@locvak`):** [https://www.youtube.com/@locvak](https://www.youtube.com/@locvak) &nbsp;·&nbsp; [80 dB Crowded Mall Demo (`youtu.be/fC-5XVUWkr8`)](https://youtu.be/fC-5XVUWkr8)
 - **LinkedIn Company Page:** [https://www.linkedin.com/company/locvak/](https://www.linkedin.com/company/locvak/)
 - **Builder (Gautam Gupta):** [https://www.linkedin.com/in/higautam/](https://www.linkedin.com/in/higautam/)
