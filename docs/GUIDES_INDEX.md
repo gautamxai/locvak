@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>LOCVAK Knowledge Journal — Complete Index of 57 Product, Benchmark &amp; Compliance Guides</h1>
+  <h1>LOCVAK Knowledge Journal — Complete Index of 62 Product, Benchmark &amp; Compliance Guides</h1>
   <p>Canonical public technical articles, firewall audits, workflow playbooks, and regional compliance guides hosted at <a href="https://locvak.com/blog/">locvak.com/blog/</a>.</p>
 </div>
 
@@ -23,6 +23,8 @@
 - [Why Built-in Mac &amp; Windows Dictation Fall Short for Serious Work — And How Local AI Intelligence Fixes It](https://locvak.com/blog/why-built-in-mac-windows-dictation-struggle-and-how-to-upgrade)
 - [Why Regulated Teams Leave ~$15/Month Cloud Voice Apps for 100% On-Device AI](https://locvak.com/blog/private-alternative-to-15-dollar-cloud-voice-tools)
 - [Beyond Headline Benchmarks: What 'Ready-to-Send' Accuracy, Clean Formatting &amp; 0-Byte Privacy Actually Look Like](https://locvak.com/blog/beyond-word-error-benchmarks-ready-to-send-speech-and-privacy)
+- [Best Offline &amp; Privacy-First Voice-to-Text Apps for Windows 11 in 2026 (Without Cloud Audio or ~$15/Mo Subscriptions)](https://locvak.com/blog/best-offline-privacy-first-voice-to-text-apps-windows-11)
+- [The True Cost of ~$15/Month Cloud AI Voice Tools: Latency Tax, 'Zero Retention' Myths &amp; The 7-Point Buyer Audit](https://locvak.com/blog/true-cost-15-dollar-cloud-voice-subscriptions-buyer-audit)
 
 ---
 
@@ -47,6 +49,9 @@
 - [Multilingual Offline Voice in Belgium &amp; Luxembourg: 4 Languages (FR/NL/DE/EN) for APD/GBA, EU Antitrust Law &amp; CSSF Banking](https://locvak.com/blog/belgium-luxembourg-apd-cssf-multilingual-offline-voice-dictation)
 - [Offline Voice Productivity in Austria: Meeting DSB, DSG, Schrems II &amp; ArbVG Works Council Standards Across DACH](https://locvak.com/blog/austria-dsb-schrems-ii-dach-offline-voice-dictation)
 - [Offline Voice Productivity in Portugal: CNPD Privacy &amp; Bilingual Portuguese + English Speed Across Lisbon &amp; Porto](https://locvak.com/blog/portugal-cnpd-gdpr-portuguese-offline-voice-dictation)
+- [Offline Voice Productivity in India: Navigating the DPDP Act, RBI/SEBI Secrecy &amp; GCC Client NDAs Across Hinglish and 10 Indian Languages](https://locvak.com/blog/india-dpdp-act-rbi-gcc-hinglish-offline-voice-productivity)
+- [Sovereign Voice Productivity in Canada &amp; Australia: Meeting Quebec Law 25, PIPEDA &amp; Australian Privacy Principles Offline](https://locvak.com/blog/canada-quebec-law-25-pipeda-and-australia-privacy-act-offline-voice)
+- [Zero-Cloud Voice Productivity Across Tokyo, Seoul, Singapore &amp; Dubai: Japanese, Korean, Mandarin, Cantonese &amp; Arabic Under APPI, PIPA, PDPA &amp; UAE PDPL](https://locvak.com/blog/apac-middle-east-appi-pipa-pdpa-uae-pdpl-cjk-arabic-offline-voice)
 - [US State Privacy &amp; Biometric Laws (Illinois BIPA, California CCPA/CPRA, Texas CUBI &amp; NY SHIELD)](https://locvak.com/blog/us-state-biometric-and-privacy-laws-bipa-ccpa-voice-dictation)
 - [CMMC 2.0, ITAR &amp; FedRAMP Air-Gapped Reality: Why US Defense Contractors Run Voice Productivity Strictly On-Device](https://locvak.com/blog/us-govcon-itar-fedramp-defense-engineering-offline-dictation)
 - [Surviving US Tax Season &amp; SEC/FINRA Supervision: How CPAs, CFPs &amp; Advisory Teams Draft Memos 4x Faster Without Cloud Uploads](https://locvak.com/blog/us-cpa-tax-advisory-sec-finra-compliance-offline-voice)
